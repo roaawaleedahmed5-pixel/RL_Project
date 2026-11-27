@@ -1,0 +1,12 @@
+Step 01O: 200 mm qRef-to-qReady guide-path feasibility
+TCP start and target start (m): [0.61216908 -0.00000000 0.55601991].
+Target direction: [-0.97527205 -0.00000000 -0.22100774].
+Target endpoint (m): [0.41711467 -0.00000000 0.51181836].
+Guide qReady TCP distance: 312.887 mm; interpolation fraction: 0.644887.
+Constant joint increment maximum: 0.001266 rad; limit 0.010000 rad; pass 1.
+Limits pass 1; any collision 0; TCP box pass 1; target box pass 1.
+Dexterity pass 1; minimum sigma 0.287683 m/rad; maximum condition 3.070548.
+Maximum TCP-to-target error: 22.421 mm.
+Final five seconds: mean 21.845 mm; maximum 22.421 mm; tolerance pass 0.
+Sequence safety pass: 1.
+This is an offline hand-constructed feasibility sequence, not an RL result.

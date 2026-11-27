@@ -1,0 +1,34 @@
+Progress 1 Requirement 1 consolidated evidence
+Robot: frankaEmikaPanda; data format: column.
+Measurement frame: validated fingertip-center TCP.
+T_F_TCP translation (m): [0.0000 0.0000 0.1034].
+
+MATLAB model home
+  Role: Original home - rejected.
+  Arm q (rad): [0.000000 0.000000 0.000000 -1.570800 0.000000 0.000000 0.000000].
+  Fingers (m): [0.000 0.000].
+  TCP position (m): [0.25609998 -0.00000000 0.64349936].
+  TCP quaternion WXYZ: [0.27059855 -0.65328028 -0.27059755 0.65328268].
+  Limits 1; self-collision 1; valid 0; selected 0.
+  Collision pairs: panda_link5 <-> panda_link7; panda_link5 <-> panda_hand; panda_leftfinger <-> panda_rightfinger.
+
+Validated qRef
+  Role: Historical collision-free reference.
+  Arm q (rad): [0.000000 0.000000 0.000000 -1.570800 0.000000 1.867500 0.000000].
+  Fingers (m): [0.020 0.020].
+  TCP position (m): [0.61216908 -0.00000000 0.55601991].
+  TCP quaternion WXYZ: [0.05656308 0.91373192 0.37848015 0.13655536].
+  Limits 1; self-collision 0; valid 1; selected 0.
+  Collision pairs: None.
+
+Final qReady
+  Role: Selected project home and task start.
+  Arm q (rad): [0.000000 -0.785000 0.000000 -2.356000 0.000000 1.571000 0.785000].
+  Fingers (m): [0.020 0.020].
+  TCP position (m): [0.30701957 -0.00000000 0.48686956].
+  TCP quaternion WXYZ: [0.00000000 0.99999998 0.00019908 -0.00000000].
+  Limits 1; self-collision 0; valid 1; selected 1.
+  Collision pairs: None.
+
+Final convention: qReady is both project home and task start.
+The default model home is retained only as documented rejected evidence.

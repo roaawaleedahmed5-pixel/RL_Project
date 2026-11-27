@@ -1,0 +1,11 @@
+Step 01M.2: reference-anchored local joint-path screen
+Core: reference TCP +/- 0.050 m; outer box +/- 0.100 m.
+Numerical maximum joint subdivision: 0.020 rad.
+Tested endpoints: 196; passing paths: 196; failing paths: 0.
+Paths with collision: 0; outside outer box: 0; low dexterity: 0.
+Paths staying inside core: 196.
+Maximum TCP chord deviation: 0.007527 m.
+Minimum sigma along any path: 0.261469 m/rad.
+Maximum condition along any path: 3.611232.
+These are sampled joint-interpolation paths, not straight TCP tracking.
+No complete region or moving-target success claim follows from this test.

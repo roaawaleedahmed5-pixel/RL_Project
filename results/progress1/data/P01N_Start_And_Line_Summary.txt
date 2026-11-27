@@ -1,0 +1,28 @@
+Step 01N: qRef versus qReady for a 200 mm target line
+Measurement frame: validated fingertip-center TCP.
+Fixed finger position: 0.020 m per finger joint.
+TA settings: dt 0.050 s; 400 steps; duration 20.0 s; max increment 0.010 rad.
+Target: starts at robot TCP; speed 0.010 m/s; line length 0.200 m.
+Workspace box: X [0.30 0.65], Y [-0.30 0.30], Z [0.15 0.60] m.
+
+Validated qRef
+  q arm (rad): [0.0000 0.0000 0.0000 -1.5708 0.0000 1.8675 0.0000]
+  TCP (m): [0.61216908 -0.00000000 0.55601991]
+  limits 1; collision 0; inside box 1; dexterity 1; valid 1.
+  sigma min 0.287683 m/rad; condition 3.070548.
+  200 mm lines inside box: 11 / 26.
+  lines also passing initial local action estimate: 11 / 26.
+  collision pairs: None
+
+TA nominal qReady
+  q arm (rad): [0.0000 -0.7850 0.0000 -2.3560 0.0000 1.5710 0.7850]
+  TCP (m): [0.30701957 -0.00000000 0.48686956]
+  limits 1; collision 0; inside box 1; dexterity 1; valid 1.
+  sigma min 0.283229 m/rad; condition 2.024885.
+  200 mm lines inside box: 11 / 26.
+  lines also passing initial local action estimate: 11 / 26.
+  collision pairs: None
+
+Screen recommendation: Validated qRef.
+The action calculation is a first-step minimum-norm Jacobian estimate only.
+Full-line robot feasibility and moving-target tracking remain untested.

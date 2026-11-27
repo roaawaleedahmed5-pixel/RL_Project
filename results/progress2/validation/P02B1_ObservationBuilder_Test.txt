@@ -1,0 +1,7 @@
+STEP 02B.1 - OBSERVATION VALIDATION
+Status: PASS
+Observation dimension: 15
+Initial tracking error: 0.000000000000 m
+Positive X error: 0.500000
+Negative X error: -0.500000
+Violation flag test: 1

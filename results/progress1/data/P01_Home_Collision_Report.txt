@@ -1,0 +1,8 @@
+Franka Panda Home Collision Check
+Collision geometries: 11
+Self-collision detected: 1
+
+panda_link5 <--> panda_link7
+panda_link5 <--> panda_hand
+panda_link7 <--> panda_hand
+panda_leftfinger <--> panda_rightfinger

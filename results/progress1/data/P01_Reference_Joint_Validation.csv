@@ -1,0 +1,10 @@
+Body,Original,Reference,LowerLimit,UpperLimit,Valid
+panda_link1,0,0,-2.8973,2.8973,1
+panda_link2,0,0,-1.7628,1.7628,1
+panda_link3,0,0,-2.8973,2.8973,1
+panda_link4,-1.5708,-1.5708,-3.0718,-0.0698,1
+panda_link5,0,0,-2.8973,2.8973,1
+panda_link6,0,1.8675,-0.0175,3.7525,1
+panda_link7,0,0,-2.8973,2.8973,1
+panda_leftfinger,0,0.02,0,0.04,1
+panda_rightfinger,0,0.02,0,0.04,1

@@ -1,0 +1,3 @@
+StartID,StartName,J1_rad,J2_rad,J3_rad,J4_rad,J5_rad,J6_rad,J7_rad,FingerPositionEach_m,TCP_X_m,TCP_Y_m,TCP_Z_m,WithinJointLimits,SelfCollision,CollisionPairs,TCPInsideWorkspaceBox,SigmaMin_m_per_rad,ConditionNumber,DexterityPass,StartValid,Geometric200mmDirections,InitialActionPassDirections,LocallySupported200mmDirections
+1,Validated qRef,0,0,0,-1.5708,0,1.8675,0,0.02,0.612169080131926,-3.03284965481373e-12,0.556019908790374,1,0,None,1,0.287682500215745,3.07054764701216,1,1,11,26,11
+2,TA nominal qReady,0,-0.785,0,-2.356,0,1.571,0.785,0.02,0.307019570051611,-5.93758819657446e-12,0.486869558276644,1,0,None,1,0.283228765553117,2.02488499256636,1,1,11,26,11

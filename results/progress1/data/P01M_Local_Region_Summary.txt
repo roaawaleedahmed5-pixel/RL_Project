@@ -1,0 +1,10 @@
+Step 01M: preliminary local region screen
+Reference TCP (m): [0.61216908 -3.0328497e-12 0.55601991]
+Candidate min/max (m): [0.51216908 -0.1 0.45601991] / [0.71216908 0.1 0.65601991]
+Seed 20261120; 8192 scrambled Sobol joint samples, +/- 0.350 rad.
+Candidate samples: 1252; collision-free: 1252; colliding: 0.
+Dexterity pass among collision-free candidate samples: 1252.
+Screen: sigma_min >= 0.100 m/rad and condition <= 20.0.
+Occupied 25 mm voxels: 460; >= 3 qualified samples: 222.
+No continuous target-line feasibility or per-step action test yet.
+No region is accepted for environment resets by this screen alone.

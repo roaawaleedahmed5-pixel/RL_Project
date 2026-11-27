@@ -1,0 +1,2 @@
+UniqueResets,ResetCalls,CandidateAttempts,RejectedCandidates,DuplicateAccepted,AcceptanceRate_pct,UniqueYield_pct,MinJointSeparation_rad,MinTCPSeparation_m,MinSpeed_mps,MaxSpeed_mps,MinTargetLength_m,MaxTargetLength_m,MinSigmaMin,MaxConditionNumber,MinLineClearance_m,MaxLineStepError_m
+20,20,29,9,0,68.9655172413793,68.9655172413793,0.0293959560921973,0.0016604866545891,0.0060965156731381,0.00989007518208997,0.121930313462762,0.197801503641799,0.279493622812214,2.08220117520395,0.000678878049342024,9.95839695427936e-17

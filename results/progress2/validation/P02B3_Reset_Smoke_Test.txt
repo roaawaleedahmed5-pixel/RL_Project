@@ -1,0 +1,11 @@
+STEP 02B.3 - RESET SMOKE TEST
+Nominal reset: PASS
+Sampled reset: PASS
+Reproducibility: PASS
+Joint sampling range: PASS
+Target initialization: PASS
+Dexterity: PASS
+Target-line containment: PASS
+Sampled sigma_min: 0.289900
+Sampled condition number: 1.958056
+Sampled target speed: 0.006097 m/s

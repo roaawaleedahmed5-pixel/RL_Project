@@ -1,0 +1,9 @@
+Configuration,FromBody,ToBody,X_m,Y_m,Z_m
+Home,panda_link7,panda_link8,-1.96480938819985e-17,-0,0.107
+Home,panda_link8,panda_hand,-0,-0,-0
+Home,panda_hand,panda_leftfinger,-4.43226612401627e-17,2.15709228133386e-18,0.0584
+Home,panda_hand,panda_rightfinger,-4.43226612401627e-17,2.15709228133386e-18,0.0584
+Reference,panda_link7,panda_link8,-6.53033781420548e-17,-8.07793566946316e-28,0.107
+Reference,panda_link8,panda_hand,0,-0,-0
+Reference,panda_hand,panda_leftfinger,3.18925030669828e-17,0.02,0.0584
+Reference,panda_hand,panda_rightfinger,3.43457725336738e-17,-0.02,0.0584

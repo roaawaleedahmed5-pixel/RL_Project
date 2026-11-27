@@ -1,0 +1,12 @@
+Step 01M.3: provisional straight-line target geometry
+Robot start: validated reference TCP [0.61216908 -0.00000000 0.55601991] m.
+Core: reference TCP +/- 0.050 m on each axis.
+Time step: 0.050 s; provisional duration: 6.0 s; final assessment: 1.0 to 6.0 s.
+Target speeds: 0, 0.005, 0.010 m/s; maximum per-step movement 0.0005 m.
+Initial moving-target distance: 0.010 m; tolerance: 0.020 m.
+Cases: 59 total; 53 accepted; 6 rejected as expected.
+Accepted moving lines: 52 / 52; boundary controls rejected: 6 / 6.
+Maximum nearest checked endpoint distance over accepted lines: 17.612 mm.
+Endpoint proximity is a sampling diagnostic, not a tracking guarantee.
+No robot motion, per-step joint action, or TCP-to-target tracking was tested.
+Team configuration ranges and evaluation seed remain unavailable.

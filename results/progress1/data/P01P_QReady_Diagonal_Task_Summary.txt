@@ -1,0 +1,14 @@
+Step 01P: qReady task-start and diagonal target definition
+Task measurement frame: validated fingertip-center TCP.
+Fixed finger position: 0.020 m for each finger joint.
+qReady arm (rad): [0.0000 -0.7850 0.0000 -2.3560 0.0000 1.5710 0.7850].
+TCP/target start (m): [0.30701957 -0.00000000 0.48686956].
+Start checks: limits 1; collision 0; inside box 1; dexterity 1; valid 1.
+Minimum sigma 0.283229 m/rad; condition 2.024885.
+Target direction: [0.57735027 0.57735027 -0.57735027] ([+X,+Y,-Z]).
+Target endpoint (m): [0.42248962 0.11547005 0.37139950].
+Episode: 20.0 s, 400 steps, 0.010 m/s, 0.200 m target travel.
+Geometric ray available inside box: 0.520 m; selected fraction 38.5%.
+Minimum target-line box clearance: 7.020 mm.
+Initial joint-increment estimate: 0.000990 rad; limit pass 1.
+No complete robot path or tracking success is claimed by this test.

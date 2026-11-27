@@ -1,0 +1,9 @@
+STEP 02C.2 - ACTION CLIPPING
+Action clipping: PASS
+Joint displacement: PASS
+Target advancement: PASS
+Reward formulation: PASS
+Safety checks: PASS
+Episode termination: PASS
+Reward: 1.00438115
+Expected reward: 1.00438115

@@ -1,0 +1,49 @@
+STEP 02B.4 - RESET DIVERSITY VALIDATION
+========================================
+
+Status: PASS
+Unique valid configurations: 20
+Sampling seed: 46402
+Reset calls: 20
+Candidate attempts: 29
+Rejected candidates: 9
+Duplicate accepted configurations skipped: 0
+Candidate acceptance rate: 68.97 %
+Unique reset yield: 68.97 %
+
+Target direction: [0.577350 0.577350 -0.577350]
+Target speed range: 0.00610 - 0.00989 m/s
+Target direction fixed across episodes: YES
+Target speed constant within each episode: YES
+Direction reversal: NONE
+Target-line workspace validation: PASS
+
+Minimum pairwise joint separation: 0.02939596 rad
+Minimum pairwise TCP separation: 0.00166049 m
+Minimum singular value: 0.279494
+Maximum condition number: 2.082201
+Minimum target-line clearance: 0.000679 m
+
+REJECTION BREAKDOWN
+invalid_numeric: 0
+invalid_direction: 0
+target_speed_range: 0
+target_direction: 0
+joint_limits: 0
+self_collision: 0
+tcp_outside_workspace: 9
+dexterity: 0
+target_line_outside_workspace: 0
+other: 0
+
+All 20 initial configurations passed:
+Joint limits: PASS
+Self-collision: PASS
+TCP workspace: PASS
+Dexterity: PASS
+Target-line containment: PASS
+15D observation: PASS
+Initial tracking error: PASS
+
+This validation establishes reset validity and diversity.
+It does not establish successful robot tracking.

@@ -1,0 +1,2 @@
+SelectedIKCandidate,EndpointError_m,JointTravelNorm_rad,MaxJointIncrement_rad,ActionLimitPass,AllWithinJointLimits,AnySelfCollision,AllTCPInsideWorkspace,AllDexterityPass,MinimumSigma_m_per_rad,MaximumConditionNumber,MaximumTrackingError_m,MeanFinalFiveSecondError_m,MaxFinalFiveSecondError_m,FinalWindowTolerancePass,SequenceSafetyPass
+1,7.54547439109178e-09,0.605554466484027,0.00108257788776889,1,1,0,1,1,0.273066563045043,2.50236908280527,0.0126400732619483,0.00525349716918154,0.00947220255175278,1,1

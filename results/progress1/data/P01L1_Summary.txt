@@ -1,0 +1,11 @@
+Step 01L.1 empirical workspace coverage; MATLAB R2025b
+Joint-space samples per method: [16384 32768 65536 131072]
+Seeds: [20261116 20261117 20261118 20261119]; Sobol scrambling: MatousekAffineOwen
+Fixed voxel origin (m): [-0.941044363771822 -0.938770391767307 -0.425319763475169]
+Saved Step 01L first-level data reused and verified for methods 1 and 2.
+No collision checks. Occupancy describes sampled kinematic reachability only.
+Coverage assessment by voxel size (mm):
+25: Not yet established
+50: Not yet established
+100: Not yet established
+Finite samples cannot prove complete workspace coverage.

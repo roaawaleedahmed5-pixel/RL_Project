@@ -1,0 +1,11 @@
+RejectionReason,Count
+invalid_numeric,0
+invalid_direction,0
+target_speed_range,0
+target_direction,0
+joint_limits,0
+self_collision,0
+tcp_outside_workspace,9
+dexterity,0
+target_line_outside_workspace,0
+other,0

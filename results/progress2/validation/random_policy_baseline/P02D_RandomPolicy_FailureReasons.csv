@@ -1,0 +1,7 @@
+FailureReason,NumberOfEpisodes
+none,0
+tracking_failure,4
+joint_limit,0
+self_collision,0
+tcp_outside_workspace,26
+invalid_numeric_state,0

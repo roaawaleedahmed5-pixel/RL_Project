@@ -1,0 +1,14 @@
+Step 01Q: offline endpoint IK and path audit
+IK use: feasibility and visualization only; never in the RL loop.
+Start qReady (rad): [0.000000 -0.785000 0.000000 -2.356000 0.000000 1.571000 0.785000].
+End IK (rad): [0.100328 -0.351969 0.129276 -2.321328 0.110031 1.943952 0.785000].
+Target start (m): [0.30701957 -0.00000000 0.48686956].
+Target end (m): [0.42248962 0.11547005 0.37139950].
+IK TCP end (m): [0.42248962 0.11547006 0.37139950].
+Endpoint error: 0.000008 mm.
+Target direction: [0.57735027 0.57735027 -0.57735027].
+Episode: 20.0 s; 200.0 mm; speed 0.0100 m/s.
+Interpolation checks: limit 1; collision 0; box 1; dexterity 1; action 1.
+Max joint increment: 0.00108258 rad.
+Final-five-second mean/max error: 5.253 / 9.472 mm; tolerance pass 1.
+Sequence safety pass: 1.

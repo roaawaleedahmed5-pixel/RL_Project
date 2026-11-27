@@ -1,0 +1,9 @@
+BodyA,BodyB,State
+panda_link5,panda_link7,Closed
+panda_link5,panda_hand,Closed
+panda_link7,panda_hand,Closed
+panda_leftfinger,panda_rightfinger,Closed
+panda_link5,panda_link7,Open
+panda_link5,panda_hand,Open
+panda_link7,panda_hand,Open
+panda_link5,panda_rightfinger,Open
