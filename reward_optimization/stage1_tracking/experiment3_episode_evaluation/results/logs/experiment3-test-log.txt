@@ -1,0 +1,19 @@
+Experiment 3 | MATLAB 25.2.0.2998904 (R2025b) | tuning seeds 46740  46741 | reserved evaluation seed 46430 unused.
+Running testStage1Reward
+.......
+Done testStage1Reward
+__________
+
+Running testExperiment3
+..
+Done testExperiment3
+__________
+
+Loaded verified original-environment trajectories from local evidence.
+Baseline returns 34.949077018 and 524.987028385; maximum transition difference 0.
+Matched genuine bounded safety failures: 3; rejected ordinary constructions: 4.
+Verified both archived histories against the original environment; saved rewards match computed R0.
+Verified zero-weight identity, exact R2 inside tolerance, all component sums and R1 discounted/undiscounted identities.
+Computed returns for executed transitions only at gamma 0.99       0.995       0.999           1.
+Saved 30 synthetic and 61 Panda cases, 2704 ranking rows and 6 skipped comparisons.
+No RL agents trained. Six PNG and FIG pairs saved. Experiment 3 completed.

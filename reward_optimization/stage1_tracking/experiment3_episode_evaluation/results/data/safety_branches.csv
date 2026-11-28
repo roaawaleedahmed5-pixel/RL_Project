@@ -1,0 +1,5 @@
+DecisionStep,Condition,ContinueID,RecoverID,BoundedID,CounterfactualID,BoundedStatus,BoundedReason,DecisionErrorMM,BoundedAction_1,BoundedAction_2,BoundedAction_3,BoundedAction_4,BoundedAction_5,BoundedAction_6,BoundedAction_7
+20,prepared_nominal,decision20_stay,decision20_recover,decision20_bounded_failure,decision20_invalid_counterfactual,genuine_bounded,tcp_outside_workspace,21.4831708882592,-0.01,-0.01,-0.01,-0.01,-0.01,-0.01,0.01
+160,prepared_nominal,decision160_stay,decision160_recover,decision160_bounded_failure,decision160_invalid_counterfactual,genuine_bounded,tcp_outside_workspace,89.2155834090732,-0.01,-0.01,-0.01,-0.01,-0.01,-0.01,0.01
+330,prepared_nominal,decision330_stay,decision330_recover,decision330_bounded_failure,decision330_invalid_counterfactual,genuine_bounded,tcp_outside_workspace,173.893661529027,-0.01,-0.01,-0.01,-0.01,-0.01,-0.01,0.01
+0,ordinary_nominal,stationary10,accurate,,reset_invalid,not_attempted,none,0,NaN,NaN,NaN,NaN,NaN,NaN,NaN
